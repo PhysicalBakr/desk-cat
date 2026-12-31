@@ -16,7 +16,7 @@ Needs about 450 MB of free space. After that, updates are one click in Settings.
 
 ## What it does
 
-- **Pets:** cat, dog, bunny, frog, dragon or crab, with hats, collars and 20 colors
+- **Pets:** cat, dog, bunny, frog, dragon, crab, fox, raccoon, otter, axolotl, duck or hedgehog, with hats, collars and 20 colors
 - **Reminders:** type "check the laundry in 40 min" and it comes to get you. It gets bigger the longer you ignore it.
 - **Toys:** throw the yarn ball, put out a box, use the laser or drop a treat
 - **Focus mode:** it naps while you work, then wakes you up for a break
